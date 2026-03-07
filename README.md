@@ -1,2 +1,3 @@
 # PROTEUS
-Underwater Simulator
+Underwater Simulator built with DAVE
+
